@@ -43,4 +43,4 @@ Mỗi thư mục `exNN/` tương ứng với một bài tập, gồm:
 
 ### Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
 
-![Demo Bài 18](assets/ex18-demo.png)
+![Demo Bài 18](/assets/ex18-demo.png)
