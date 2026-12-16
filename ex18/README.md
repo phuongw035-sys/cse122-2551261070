@@ -11,7 +11,6 @@ Repository lưu trữ các bài tập thực hành môn **Phát triển ứng d�
 
 ```text
 cse122-2551261070/
-├── README.md
 ├── assets/
 │   └── ex18-demo.png
 ├── ex01/ ... ex11/
@@ -19,13 +18,15 @@ cse122-2551261070/
 │   ├── index.html
 │   ├── css/
 │   │   └── style.css
-│   └── images/
-│       └── Diendien.jpg
+│   ├── images/
+│   │   └── Diendien.jpg
+│   └── README.md
 ├── ex19/
 └── ex25/
 ```
 
 Mỗi thư mục `exNN/` tương ứng với một bài tập, gồm:
+
 - `index.html`: Trang HTML chính của bài.
 - `css/style.css`: Tập tin định dạng giao diện CSS.
 - `images/`: Tài nguyên hình ảnh sử dụng trong bài.
