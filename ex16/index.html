@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) với tính năng thêm mới, đánh dấu hoàn thành, xoá công việc và bộ đếm tự động."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)</title>
+  </head>
+  <body>
+    <main class="todo-page">
+      <section class="todo-section" aria-labelledby="todo-heading">
+        <article class="ung-dung">
+          <header class="app-header">
+            <h1 id="todo-heading">Danh sách việc cần làm</h1>
+            <p class="app-subtitle">
+              Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng
+              JavaScript.
+            </p>
+          </header>
+
+          <form id="todo-form" class="thanh-nhap">
+            <label for="todo-input" class="sr-only">Nhập công việc mới</label>
+            <input
+              id="todo-input"
+              class="task-input"
+              type="text"
+              placeholder="Hoàn thành bài tập Lập trình Web"
+              autocomplete="off"
+            />
+            <button type="submit" class="add-btn">Thêm</button>
+          </form>
+
+          <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+          <footer id="todo-footer" class="chan-trang">
+            Còn 2 việc chưa hoàn thành
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>HOANG TRAN PHUONG · MSSV: 2551261070 · CSE122</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
