@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Đồng hồ số điện tử thời gian thực hiển thị giờ phút giây bằng ảnh LED 7 thanh và lời chào theo giờ hệ thống."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Bài 13: Đồng hồ số điện tử thời gian thực</title>
+  </head>
+  <body>
+    <main class="clock-app">
+      <section class="clock-section" aria-labelledby="clock-heading">
+        <h1 id="clock-heading" class="sr-only">
+          Đồng hồ số điện tử thời gian thực
+        </h1>
+
+        <div class="clock-board" role="timer" aria-live="off">
+          <img
+            id="hour-tens"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng chục giờ: 0"
+            width="60"
+            height="98"
+          />
+          <img
+            id="hour-ones"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng đơn vị giờ: 0"
+            width="60"
+            height="98"
+          />
+          <img
+            class="clock-colon"
+            src="images/haicham.gif"
+            alt=""
+            width="28"
+            height="98"
+          />
+          <img
+            id="minute-tens"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng chục phút: 0"
+            width="60"
+            height="98"
+          />
+          <img
+            id="minute-ones"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng đơn vị phút: 0"
+            width="60"
+            height="98"
+          />
+          <img
+            class="clock-colon"
+            src="images/haicham.gif"
+            alt=""
+            width="28"
+            height="98"
+          />
+          <img
+            id="second-tens"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng chục giây: 0"
+            width="60"
+            height="98"
+          />
+          <img
+            id="second-ones"
+            class="clock-digit"
+            src="images/00.gif"
+            alt="Chữ số hàng đơn vị giây: 0"
+            width="60"
+            height="98"
+          />
+        </div>
+
+        <div class="greeting-panel">
+          <div class="greeting-card">
+            <p id="greeting-text" class="greeting-text" aria-live="polite">
+              Chào buổi sáng
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
