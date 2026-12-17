@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas — Hệ thống bài tập Lập trình Web (CSE122)." />
+  <title>Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="portal-layout">
+    <header class="portal-banner">
+      <figure class="banner-logo">
+        <img src="images/LogoTT.gif" alt="Logo Trung Tâm Tin học" width="60" height="60" />
+      </figure>
+      <h1 id="portal-title" class="banner-title">Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <nav class="portal-menu" aria-label="Danh mục bài tập">
+      <ul class="menu-list">
+        <li><a href="#html" class="menu-link is-active">Ngôn ngữ HTML</a></li>
+        <li><a href="#javascript" class="menu-link">Ngôn ngữ JavaScript</a></li>
+        <li><a href="#js-objects" class="menu-link">Các đối tượng trong JavaScript</a></li>
+        <li><a href="#css-modern" class="menu-link">CSS và bố cục hiện đại</a></li>
+      </ul>
+    </nav>
+
+    <main class="portal-main" aria-labelledby="main-heading">
+      <article class="content-card">
+        <h2 id="main-heading" class="section-heading">Bài tập HTML cơ bản</h2>
+
+        <nav class="topic-bar" aria-label="Chủ đề bài tập">
+          <ul class="topic-list">
+            <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
+            <li><a href="#phan-tich-chuoi">Phân tích chuỗi</a></li>
+            <li><a href="#tim-va-thay-the">Tìm và thay thế</a></li>
+          </ul>
+        </nav>
+
+        <section class="exercise-box" aria-labelledby="exercise-prompt">
+          <p id="exercise-prompt" class="exercise-prompt">Thiết kế trang web có nội dung như sau:</p>
+          <div class="preview-box">
+            <p class="preview-org">Trung Tâm Tin học – ĐH KHTN</p>
+            <p class="preview-welcome">Chào mừng các bạn đến với ngôn ngữ HTML</p>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <aside class="portal-ads" aria-labelledby="ads-heading">
+      <h2 id="ads-heading" class="visually-hidden">Quảng cáo</h2>
+      <figure class="ad-item">
+        <img src="images/Qcao01.gif" alt="Quảng cáo 1: HTML5 &amp; CSS3" width="160" height="100" />
+      </figure>
+      <figure class="ad-item">
+        <img src="images/Qcao02.gif" alt="Quảng cáo 2: JavaScript DOM" width="160" height="100" />
+      </figure>
+    </aside>
+  </div>
+
+  <footer class="portal-footer">
+    <p>Sinh viên: Hoàng Trần Phương &bull; MSSV: 2551261070 &bull; CSE122: Phát triển ứng dụng Web cơ bản</p>
+  </footer>
+</body>
+</html>
