@@ -1,0 +1,151 @@
+:root {
+  --primary: #2e7d32;
+  --primary-dark: #1b5e20;
+  --accent: #ffeb3b;
+  --border-color: #e0e6df;
+  --bg-page: #ffffff;
+  --bg-card: #ffffff;
+  --text-main: #333333;
+  --text-muted: #555555;
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #2e7d32;
+    --primary-dark: #81c784;
+    --accent: #ffeb3b;
+    --border-color: #2f3d30;
+    --bg-page: #121612;
+    --bg-card: #1b221b;
+    --text-main: #e6ede6;
+    --text-muted: #b8c7b8;
+    --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.page-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background-color: var(--primary);
+  color: var(--accent);
+  text-align: center;
+  padding: 18px;
+  border-radius: 6px;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.dan-nhap {
+  margin: 0;
+  color: var(--primary-dark);
+  font-style: italic;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.96rem;
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.the {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.the:hover {
+  transform: translateY(-2px);
+}
+
+.the figure {
+  margin: 0;
+}
+
+.the img {
+  width: 100%;
+  max-width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid var(--primary);
+}
+
+.card-body {
+  padding: 12px 14px 14px;
+}
+
+.card-body h2 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.card-body p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.site-footer {
+  text-align: center;
+  padding: 14px 24px 0;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 12px;
+  }
+
+  .dan-nhap {
+    padding: 12px 16px;
+  }
+
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}
