@@ -1,0 +1,188 @@
+:root {
+  --primary-red: #C62828;
+  --primary-blue: #1565C0;
+  --page-bg: #f4f6f8;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --calendar-bg: #FFFFFF;
+  --calendar-border: #ccc;
+  --input-bg: #ffffff;
+  --input-border: #d0d7de;
+  --text-color: #222222;
+  --btn-bg: #455A64;
+  --btn-hover: #37474F;
+  --btn-text: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-red: #ef5350;
+    --primary-blue: #64b5f6;
+    --page-bg: #12161c;
+    --card-bg: rgba(28, 33, 40, 0.94);
+    --calendar-bg: #161b22;
+    --calendar-border: #30363d;
+    --input-bg: #0d1117;
+    --input-border: #30363d;
+    --text-color: #e6edf3;
+    --btn-bg: #546e7a;
+    --btn-hover: #607d8b;
+    --shadow-color: rgba(0, 0, 0, 0.45);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--page-bg);
+  background-image: url("../images/Nen.gif");
+  background-repeat: repeat;
+  color: var(--text-color);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.khung-bai {
+  width: 420px;
+  max-width: 100%;
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 8px 24px var(--shadow-color);
+  text-align: center;
+}
+
+.to-lich {
+  border: 1px solid var(--calendar-border);
+  background: var(--calendar-bg);
+  border-radius: 6px;
+  padding: 18px 16px;
+}
+
+.nam {
+  color: var(--primary-red);
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.thang {
+  color: var(--primary-blue);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.ngay {
+  color: var(--primary-red);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 4px 0;
+}
+
+.thu {
+  color: var(--primary-blue);
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.chao {
+  color: var(--primary-red);
+  font-size: 17px;
+  font-style: italic;
+  margin: 16px 0;
+}
+
+#form-lich {
+  border: 2px solid var(--primary-blue);
+  border-radius: 8px;
+  padding: 14px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.form-group input {
+  width: 68px;
+  padding: 6px 4px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--text-color);
+}
+
+#year-input {
+  width: 78px;
+}
+
+.submit-btn {
+  width: 62px;
+  padding: 8px 10px;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: var(--btn-hover);
+}
+
+.error-message {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--primary-red);
+}
+
+@media (max-width: 700px) {
+  .khung-bai {
+    width: 100%;
+    max-width: 420px;
+    padding: 16px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+  }
+}
