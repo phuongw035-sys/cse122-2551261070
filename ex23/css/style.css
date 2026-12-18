@@ -1,0 +1,136 @@
+:root {
+  --bg-page: #f5f6f8;
+  --text-primary: #1a1d24;
+  --text-muted: #5a6270;
+  --card-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  --card-shadow-hover: 0 12px 26px rgba(0, 0, 0, 0.22);
+  --overlay-start: rgba(0, 0, 0, 0);
+  --overlay-end: rgba(0, 0, 0, 0.78);
+  --overlay-text: #ffffff;
+  --border-footer: #e0e3e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #11141a;
+    --text-primary: #f1f3f5;
+    --text-muted: #a3aab8;
+    --card-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    --card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.65);
+    --overlay-start: rgba(0, 0, 0, 0);
+    --overlay-end: rgba(0, 0, 0, 0.85);
+    --overlay-text: #ffffff;
+    --border-footer: #262b36;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px 24px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.page-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.site-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.o-anh {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: box-shadow 0.35s ease;
+}
+
+.o-anh:hover {
+  box-shadow: var(--card-shadow-hover);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 14px 10px;
+  background: linear-gradient(to bottom, var(--overlay-start), var(--overlay-end));
+  color: var(--overlay-text);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+}
+
+.site-footer {
+  margin-top: 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-footer);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header h1 {
+    font-size: 1.4rem;
+  }
+}
