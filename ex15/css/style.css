@@ -196,3 +196,13 @@ body {
     font-size: 18px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .calc-btn {
+    transition: none;
+  }
+
+  .calc-btn:active {
+    transform: none;
+  }
+}
