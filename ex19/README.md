@@ -34,6 +34,36 @@ ex19/
 
 Mở trực tiếp tệp `index.html` trong thư mục `ex19/` bằng trình duyệt web hoặc sử dụng extension **Live Server** trong VS Code.
 
+## Kỹ thuật CSS nổi bật
+
+```css
+/* Bố cục 2 cột ảnh trái - chữ phải */
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Tiêu đề vàng đồng có bóng đổ kép */
+.right-col h1 {
+  color: var(--color-title);
+  font-size: 28px;
+  text-shadow:
+    1px 1px 0 var(--color-title-shadow),
+    2px 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung nội dung viền nét đứt */
+.content-box {
+  border: 2px dashed var(--color-accent);
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+```
+
 ## Demo giao diện
 
 ![Demo Bài 19](../assets/ex19-demo.png)
