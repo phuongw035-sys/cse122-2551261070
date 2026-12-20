@@ -38,6 +38,8 @@ ex25/
 
 Mở trực tiếp tệp `index.html` trong thư mục `ex25/` bằng trình duyệt web hoặc sử dụng extension **Live Server** trong VS Code.
 
+> Dự án HTML/CSS tĩnh sử dụng Bootstrap 6 qua CDN, không dùng `npm` hay `package.json`.
+
 ## Demo giao diện
 
 ![Demo Bài 25](../assets/ex25-demo.png)
