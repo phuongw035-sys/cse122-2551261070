@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --color-text: #222222;
   --color-bg: #ffffff;
   --color-title: #c9a227;
@@ -46,6 +47,7 @@ body {
   color: var(--color-title);
   font-size: 28px;
   font-weight: bold;
+  text-wrap: balance;
   margin-top: 0;
   margin-bottom: 16px;
   text-shadow:
