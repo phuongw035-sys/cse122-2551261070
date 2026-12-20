@@ -1,0 +1,54 @@
+:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+  --surface-bg: #ffffff;
+  --text-primary: #212529;
+  --border-subtle: rgba(0, 0, 0, 0.125);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-bg: #1e2227;
+    --text-primary: #f1f3f5;
+    --border-subtle: rgba(255, 255, 255, 0.12);
+  }
+
+  body.bg-1 {
+    background-color: #14171a;
+    color: var(--text-primary);
+  }
+
+  .card,
+  .card-header.bg-white,
+  .list-group-item {
+    background-color: var(--surface-bg);
+    color: var(--text-primary);
+    border-color: var(--border-subtle);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+}
+
+.progress {
+  --bs-progress-height: var(--progress-height);
+}
+
+@media (max-width: 700px) {
+  .row.g-0.min-vh-100 {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+}
