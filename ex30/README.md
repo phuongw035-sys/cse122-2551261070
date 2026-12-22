@@ -31,7 +31,12 @@ ex30/
 
 ## Cách chạy
 
-Mở trực tiếp tệp `index.html` trong thư mục `ex30/` bằng trình duyệt web hoặc sử dụng extension **Live Server** trong VS Code.
+1. Clone repository về máy và di chuyển vào thư mục bài tập:
+   ```bash
+   git clone https://github.com/phuongw035-sys/cse122-2551261070.git
+   cd cse122-2551261070/ex30
+   ```
+2. Mở tệp `index.html` bằng trình duyệt web hoặc chạy qua extension **Live Server** trong VS Code.
 
 ## Demo giao diện
 
