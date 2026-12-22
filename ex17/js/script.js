@@ -117,27 +117,31 @@
     return setFieldState(confirmPasswordInput, msgEl, true);
   }
 
-  const validators = [
-    { input: fullNameInput, validate: validateFullName },
-    { input: emailInput, validate: validateEmail },
-    { input: passwordInput, validate: validatePassword },
-    { input: confirmPasswordInput, validate: validateConfirmPassword },
-  ];
+  const validatorMap = new Map([
+    [fullNameInput, validateFullName],
+    [emailInput, validateEmail],
+    [passwordInput, validatePassword],
+    [confirmPasswordInput, validateConfirmPassword],
+  ]);
 
-  validators.forEach(({ input, validate }) => {
-    input.addEventListener("input", () => {
-      formStatus.textContent = "";
-      validate();
+  form.addEventListener("input", (event) => {
+    const validate = validatorMap.get(event.target);
+    if (!validate) {
+      return;
+    }
 
-      if (
-        input === passwordInput &&
-        (confirmPasswordInput.value.length > 0 ||
-          confirmPasswordInput.classList.contains("loi") ||
-          confirmPasswordInput.classList.contains("ok"))
-      ) {
-        validateConfirmPassword();
-      }
-    });
+    formStatus.textContent = "";
+    validate();
+
+    // Re-check confirm password live when password changes if already touched
+    if (
+      event.target === passwordInput &&
+      (confirmPasswordInput.value.length > 0 ||
+        confirmPasswordInput.classList.contains("loi") ||
+        confirmPasswordInput.classList.contains("ok"))
+    ) {
+      validateConfirmPassword();
+    }
   });
 
   form.addEventListener("submit", (event) => {
@@ -146,7 +150,7 @@
     let firstInvalid = null;
     let allValid = true;
 
-    validators.forEach(({ input, validate }) => {
+    validatorMap.forEach((validate, input) => {
       const ok = validate();
       if (!ok) {
         allValid = false;
