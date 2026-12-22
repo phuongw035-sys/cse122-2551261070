@@ -34,7 +34,16 @@ ex16/
 
 ## Cách chạy
 
-Mở trực tiếp tệp `index.html` trong thư mục `ex16/` bằng trình duyệt web hoặc sử dụng extension **Live Server** trong VS Code.
+1. Clone repository về máy và di chuyển vào thư mục dự án:
+   ```bash
+   git clone https://github.com/phuongw035-sys/cse122-2551261070.git
+   cd cse122-2551261070
+   ```
+2. Mở tệp `ex16/index.html` trực tiếp bằng trình duyệt web hoặc khởi chạy nhanh với **Live Server** trong VS Code:
+   ```bash
+   # Hoặc mở nhanh trên Windows
+   start ex16/index.html
+   ```
 
 ## Demo giao diện
 
