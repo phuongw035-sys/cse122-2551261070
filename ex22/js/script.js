@@ -1,5 +1,25 @@
+const THEME_STORAGE_KEY = "ex22-theme";
 const toggleButton = document.getElementById("theme-toggle");
 const statusText = document.getElementById("theme-status");
+
+function getSavedThemeIsDark() {
+  try {
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === "dark") return true;
+    if (saved === "light") return false;
+  } catch {
+    // Ignore storage access errors in restricted environments
+  }
+  return document.body.classList.contains("toi");
+}
+
+function saveTheme(isDark) {
+  try {
+    localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+  } catch {
+    // Ignore storage access errors in restricted environments
+  }
+}
 
 function updateThemeUI(isDark) {
   document.body.classList.toggle("toi", isDark);
@@ -16,9 +36,13 @@ function updateThemeUI(isDark) {
   }
 }
 
+updateThemeUI(getSavedThemeIsDark());
+
 if (toggleButton) {
   toggleButton.addEventListener("click", () => {
     const isCurrentlyDark = document.body.classList.contains("toi");
-    updateThemeUI(!isCurrentlyDark);
+    const nextIsDark = !isCurrentlyDark;
+    updateThemeUI(nextIsDark);
+    saveTheme(nextIsDark);
   });
 }
