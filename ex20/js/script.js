@@ -1,8 +1,9 @@
 document.addEventListener("DOMContentLoaded", () => {
   const previewImage = document.getElementById("preview-image");
-  const buttons = document.querySelectorAll(".effect-btn");
+  const buttonBar = document.querySelector(".thanh-nut");
+  const buttons = buttonBar ? buttonBar.querySelectorAll(".effect-btn") : [];
 
-  if (!previewImage || buttons.length === 0) {
+  if (!previewImage || !buttonBar || buttons.length === 0) {
     return;
   }
 
@@ -21,7 +22,11 @@ document.addEventListener("DOMContentLoaded", () => {
     previewImage.className = `effect-target effect-${effectName}`;
   };
 
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => applyEffect(button));
+  buttonBar.addEventListener("click", (event) => {
+    const button = event.target.closest(".effect-btn");
+    if (!button || !buttonBar.contains(button)) {
+      return;
+    }
+    applyEffect(button);
   });
 });
