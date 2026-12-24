@@ -30,6 +30,10 @@
     color: var(--text-main);
   }
 
+  .nav-pills .nav-link:not(.active):hover {
+    background-color: var(--surface-bg);
+  }
+
   .site-footer {
     color: var(--text-muted);
   }
