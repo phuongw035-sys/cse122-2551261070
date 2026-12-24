@@ -22,10 +22,25 @@
 
   .card,
   .accordion-item,
-  .dialog {
+  .accordion-header,
+  .accordion-body,
+  .dialog,
+  .dialog-header,
+  .dialog-body,
+  .dialog-footer {
     background-color: var(--surface-bg);
     color: var(--text-main);
     border-color: var(--border-color);
+  }
+
+  .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+  }
+
+  .btn-solid.theme-secondary {
+    background-color: #495057;
+    color: #f8f9fa;
+    border-color: #495057;
   }
 
   .card-text.fg-3,
