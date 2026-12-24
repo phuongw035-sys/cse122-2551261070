@@ -1,8 +1,7 @@
 :root {
-  --sidebar-width: 230px;
-  --progress-height: 6px;
   --surface-bg: #ffffff;
   --text-primary: #212529;
+  --text-muted-dark: #adb5bd;
   --border-subtle: rgba(0, 0, 0, 0.125);
 }
 
@@ -25,6 +24,14 @@
     color: var(--text-primary);
     border-color: var(--border-subtle);
   }
+
+  .fg-3 {
+    color: var(--text-muted-dark);
+  }
+
+  .progress {
+    background-color: rgba(255, 255, 255, 0.14);
+  }
 }
 
 * {
@@ -36,20 +43,11 @@ body {
 }
 
 .sidebar {
-  width: var(--sidebar-width);
-}
-
-.sidebar .nav-link {
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.sidebar .nav-link:focus-visible {
-  outline: 2px solid #60a5fa;
-  outline-offset: 2px;
+  width: 230px;
 }
 
 .progress {
-  --bs-progress-height: var(--progress-height);
+  --bs-progress-height: 6px;
 }
 
 @media (max-width: 700px) {
