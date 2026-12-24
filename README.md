@@ -4,7 +4,7 @@ Repository lưu trữ các bài tập thực hành môn **Phát triển ứng d�
 
 ## Thông tin sinh viên
 
-- **Họ và tên:** HOANG TRAN PHUONG
+- **Họ và tên:** Hoàng Trần Phương
 - **Mã sinh viên:** `2551261070`
 - **Repository:** `cse122-2551261070`
 
