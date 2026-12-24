@@ -40,7 +40,7 @@
     --bs-table-border-color: var(--border-color);
   }
 
-  .pagination .page-link {
+  .pagination .page-item:not(.active):not(.disabled) .page-link {
     background-color: var(--surface-bg);
     border-color: var(--border-color);
     color: var(--text-main);
@@ -48,6 +48,7 @@
 
   .pagination .page-item.disabled .page-link {
     background-color: var(--page-bg);
+    border-color: var(--border-color);
     color: var(--text-muted);
   }
 }
