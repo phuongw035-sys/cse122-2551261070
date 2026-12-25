@@ -1,20 +1,19 @@
 :root {
+  --bg-page: #f8f9fa;
   --surface-bg: #ffffff;
   --text-primary: #212529;
   --text-muted-dark: #adb5bd;
   --border-subtle: rgba(0, 0, 0, 0.125);
+  --focus-ring: #0d6efd;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
+    --bg-page: #14171a;
     --surface-bg: #1e2227;
     --text-primary: #f1f3f5;
     --border-subtle: rgba(255, 255, 255, 0.12);
-  }
-
-  body.bg-1 {
-    background-color: #14171a;
-    color: var(--text-primary);
+    --focus-ring: #6ea8fe;
   }
 
   .card,
@@ -42,8 +41,24 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
+body.bg-1 {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
 .sidebar {
   width: 230px;
+}
+
+.nav-link:hover,
+.btn-solid:hover {
+  opacity: 0.9;
+}
+
+.nav-link:focus-visible,
+.btn-solid:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
 .progress {
