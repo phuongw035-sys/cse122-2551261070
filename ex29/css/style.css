@@ -6,6 +6,7 @@
   --border-color: #dee2e6;
   --table-stripe-bg: #f2f2f2;
   --table-hover-bg: #e9ecef;
+  --focus-ring: #0d6efd;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +18,7 @@
     --border-color: #343a40;
     --table-stripe-bg: #23272e;
     --table-hover-bg: #2b3038;
+    --focus-ring: #6ea8fe;
   }
 
   body.bg-1 {
@@ -57,7 +59,8 @@
   box-sizing: border-box;
 }
 
-body {
+body,
+body.bg-1 {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background-color: var(--page-bg);
   color: var(--text-main);
@@ -71,8 +74,12 @@ body {
   margin-bottom: 0;
 }
 
+.pagination .page-item:not(.active):not(.disabled) .page-link:hover {
+  background-color: var(--table-hover-bg);
+}
+
 .pagination .page-link:focus-visible {
-  outline: 2px solid #0d6efd;
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
