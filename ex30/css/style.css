@@ -50,6 +50,19 @@ body.bg-1 {
   width: 230px;
 }
 
+.dashboard-header,
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
 .nav-link:hover,
 .btn-solid:hover {
   opacity: 0.9;
